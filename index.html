@@ -1,11 +1,38 @@
-
 <!DOCTYPE html>
 <html lang="ru" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ZRLOg — Логистика, грузоперевозки, доставка и спецтехника</title>
-  <meta name="description" content="Организация грузоперевозок, доставки товаров, аренды спецтехники и логистики для бизнеса и частных клиентов по России и на международных направлениях." />
+  <title>ZRLOg (ZR Logistic) — Логистика, грузоперевозки, доставка и спецтехника</title>
+  <meta name="description" content="ZRLOg (ZR Logistic) — организация грузоперевозок, доставки товаров, аренды спецтехники (экскаваторов, самосвалов, погрузчиков) и логистики по России и на международных направлениях." />
+  <meta name="keywords" content="ZRLOg, ZR Logistic, логистика, грузоперевозки, доставка товаров, междугородние перевозки, международные перевозки, спецтехника, экскаватор, самосвал" />
+  <link rel="canonical" href="https://rkacaliev22-hash.github.io/ZRLog/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:site_name" content="ZRLOg — ZR Logistic" />
+  <meta property="og:title" content="ZRLOg (ZR Logistic) — Логистика, грузоперевозки и спецтехника" />
+  <meta property="og:description" content="Грузоперевозки, доставка товаров, поиск транспорта и работа спецтехники по России и на международных направлениях." />
+  <meta property="og:url" content="https://rkacaliev22-hash.github.io/ZRLog/" />
+  <meta property="og:image" content="https://rkacaliev22-hash.github.io/ZRLog/logo-zr.jpg" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ZRLOg",
+      "alternateName": ["ZR Logistic", "ZRLOg логистика"],
+      "url": "https://rkacaliev22-hash.github.io/ZRLog/",
+      "logo": "https://rkacaliev22-hash.github.io/ZRLog/logo-zr.jpg",
+      "telephone": "+7-938-149-12-78",
+      "email": "ruslankacaluev9@gmail.com",
+      "sameAs": [
+        "https://t.me/andr_tu"
+      ],
+      "areaServed": ["RU", "International"]
+    }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
@@ -92,16 +119,27 @@
       align-items: center;
       justify-content: space-between;
       height: 72px;
+      gap: 12px;
     }
 
     .logo {
       font-family: var(--font-display);
-      font-size: 1.5rem;
+      font-size: 1.4rem;
       font-weight: 700;
       letter-spacing: -0.04em;
       display: inline-flex;
       align-items: center;
-      gap: 4px;
+      gap: 10px;
+    }
+
+    .logo-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 1px solid var(--border-strong);
+      flex-shrink: 0;
+      background: #f5b800;
     }
 
     .logo span {
@@ -683,6 +721,12 @@
       color: var(--accent);
     }
 
+    .contact-sub {
+      font-size: 0.82rem;
+      color: var(--text-dim);
+      margin-top: 3px;
+    }
+
     .form-box {
       background: var(--bg-card);
       border: 1px solid var(--border-strong);
@@ -929,7 +973,10 @@
   <!-- Header -->
   <header>
     <div class="container header-inner">
-      <a href="#top" class="logo">ZRLOg<span>.</span></a>
+      <a href="#top" class="logo">
+        <img src="logo-zr.jpg" alt="Логотип ZRLOg — ZR Logistic" class="logo-mark" />
+        <span>ZRLOg<span>.</span></span>
+      </a>
 
       <nav class="nav-links" aria-label="Основная навигация">
         <a href="#services">Услуги</a>
@@ -1177,7 +1224,7 @@
             </div>
             <div class="feature-box">
               <h4><span>// 03</span> Прямой контакт без лишних звеньев</h4>
-              <p>Быстрая связь по телефону, в Telegram или по электронной почте на каждом этапе выполнения.</p>
+              <p>Быстрая связь по телефону, в MAX, Telegram или по электронной почте на каждом этапе выполнения.</p>
             </div>
           </div>
         </div>
@@ -1249,6 +1296,11 @@
               <div class="contact-item">
                 <div class="contact-label">Телефон</div>
                 <a href="tel:+79381491278" class="contact-value">+7 938 149-12-78</a>
+              </div>
+              <div class="contact-item">
+                <div class="contact-label">MAX</div>
+                <a href="tel:+79381491278" class="contact-value">MAX по номеру +7 938 149-12-78 ↗</a>
+                <div class="contact-sub">Привязан к основному номеру телефона</div>
               </div>
               <div class="contact-item">
                 <div class="contact-label">Telegram</div>
@@ -1343,7 +1395,10 @@
               </div>
               <pre class="dispatch-preview" id="dispatchPreview"></pre>
               <div class="dispatch-actions">
-                <a id="sendTgBtn" href="https://t.me/andr_tu" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                <button type="button" id="sendMaxBtn" class="btn btn-primary btn-sm">
+                  Скопировать для MAX (+7 938 149-12-78)
+                </button>
+                <a id="sendTgBtn" href="https://t.me/andr_tu" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
                   Отправить в Telegram ↗
                 </a>
                 <a id="sendMailBtn" href="mailto:ruslankacaluev9@gmail.com" class="btn btn-outline btn-sm">
@@ -1365,13 +1420,20 @@
     <div class="container">
       <div class="footer-top">
         <div>
-          <a href="#top" class="logo">ZRLOg<span>.</span></a>
+          <a href="#top" class="logo">
+            <img src="logo-zr.jpg" alt="Логотип ZRLOg — ZR Logistic" class="logo-mark" />
+            <span>ZRLOg<span>.</span></span>
+          </a>
           <p class="footer-tagline">Логистика, грузоперевозки и спецтехника, которые двигают бизнес вперёд.</p>
         </div>
 
         <div class="footer-contacts">
           <div>
             <div class="contact-label">Телефон</div>
+            <a href="tel:+79381491278" class="contact-value">+7 938 149-12-78</a>
+          </div>
+          <div>
+            <div class="contact-label">MAX</div>
             <a href="tel:+79381491278" class="contact-value">+7 938 149-12-78</a>
           </div>
           <div>
@@ -1388,7 +1450,7 @@
       </div>
 
       <div class="footer-bottom">
-        <span>© 2026 ZRLOg. Все права защищены.</span>
+        <span>© 2026 ZRLOg (ZR Logistic). Все права защищены.</span>
         <span>РОССИЯ • ЛОГИСТИКА, ДОСТАВКА И СПЕЦТЕХНИКА</span>
         <span>Связь с компанией — по указанным контактам</span>
       </div>
@@ -1451,9 +1513,23 @@
     const orderForm = document.getElementById('orderForm');
     const dispatchBox = document.getElementById('dispatchBox');
     const dispatchPreview = document.getElementById('dispatchPreview');
+    const sendMaxBtn = document.getElementById('sendMaxBtn');
     const sendTgBtn = document.getElementById('sendTgBtn');
     const sendMailBtn = document.getElementById('sendMailBtn');
     const copyBtn = document.getElementById('copyBtn');
+
+    async function copyToClipboard(text, buttonEl, doneLabel) {
+      try {
+        await navigator.clipboard.writeText(text);
+        const originalText = buttonEl.textContent;
+        buttonEl.textContent = doneLabel;
+        setTimeout(() => {
+          buttonEl.textContent = originalText;
+        }, 2000);
+      } catch (err) {
+        alert('Не удалось скопировать автоматически. Выделите текст заявки выше и скопируйте вручную.');
+      }
+    }
 
     orderForm.addEventListener('submit', (e) => {
       e.preventDefault();
@@ -1489,17 +1565,12 @@ Email: ${email}
       dispatchBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     });
 
-    copyBtn.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText(dispatchPreview.textContent);
-        const originalText = copyBtn.textContent;
-        copyBtn.textContent = '✓ Скопировано';
-        setTimeout(() => {
-          copyBtn.textContent = originalText;
-        }, 2000);
-      } catch (err) {
-        alert('Не удалось скопировать автоматически. Выделите текст заявки выше и скопируйте вручную.');
-      }
+    sendMaxBtn.addEventListener('click', () => {
+      copyToClipboard(dispatchPreview.textContent, sendMaxBtn, '✓ Скопировано для MAX');
+    });
+
+    copyBtn.addEventListener('click', () => {
+      copyToClipboard(dispatchPreview.textContent, copyBtn, '✓ Скопировано');
     });
 
     const privacyModal = document.getElementById('privacyModal');
